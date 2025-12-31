@@ -1,0 +1,994 @@
+2025-10-10 18:05:15 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:82:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2025-11-20 11:59:46 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:85:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-20 17:51:55 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:85:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-20 17:54:30 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:85:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-20 18:05:25 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:85:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-24 10:31:53 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:85:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-24 10:36:19 [ERROR]: Property image is required
+2025-11-24 10:36:19 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-24 11:25:45 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:85:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-24 12:59:39 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:86:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-24 12:59:43 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:86:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-24 13:01:23 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:86:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 11:01:02 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:126:13)
+2025-11-26 11:01:09 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:126:13)
+2025-11-26 12:21:11 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:21:11 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:21:11 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:21:12 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:21:49 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:21:49 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:21:50 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:21:51 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:21:59 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:21:59 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:21:59 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:22:01 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:22:03 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:22:03 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:22:04 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:22:05 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:23:08 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:23:09 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:23:09 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:23:10 [ERROR]: CastError: Cast to [Number] failed for value "[ NaN, NaN ]" (type string) at path "location.coordinates.0" because of "CastError"
+    at SchemaArray.cast (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schema\array.js:414:15)
+    at SchemaType.applySetters (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\schemaType.js:1258:12)
+    at castUpdateVal (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:626:21)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:433:24)
+    at walkUpdatePath (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:378:20)
+    at castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\helpers\query\castUpdate.js:144:7)
+    at model.Query._castUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4874:10)
+    at model.Query._findOneAndUpdate (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:3497:23)
+    at model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-26 12:29:40 [ERROR]: Property image is required
+2025-11-26 12:29:40 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:29:42 [ERROR]: Property image is required
+2025-11-26 12:29:42 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:29:44 [ERROR]: Property image is required
+2025-11-26 12:29:44 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:29:44 [ERROR]: Property image is required
+2025-11-26 12:29:44 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:29:45 [ERROR]: Property image is required
+2025-11-26 12:29:45 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:29:46 [ERROR]: Property image is required
+2025-11-26 12:29:46 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:29:53 [ERROR]: Property image is required
+2025-11-26 12:29:53 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:31:06 [ERROR]: Property image is required
+2025-11-26 12:31:06 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:31:07 [ERROR]: Property image is required
+2025-11-26 12:31:07 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:31:08 [ERROR]: Property image is required
+2025-11-26 12:31:08 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:31:08 [ERROR]: Property image is required
+2025-11-26 12:31:08 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:31:09 [ERROR]: Property image is required
+2025-11-26 12:31:09 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:31:09 [ERROR]: Property image is required
+2025-11-26 12:31:09 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:31:10 [ERROR]: Property image is required
+2025-11-26 12:31:10 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:31:11 [ERROR]: Property image is required
+2025-11-26 12:31:11 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:31:24 [ERROR]: Property image is required
+2025-11-26 12:31:24 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:43:37 [ERROR]: Property image is required
+2025-11-26 12:43:37 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 12:47:59 [ERROR]: Property image is required
+2025-11-26 12:47:59 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 13:04:13 [ERROR]: Property image is required
+2025-11-26 13:04:13 [ERROR]: CustomError: Property image is required
+    at addProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:372:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at done (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:59:7)
+    at indicateDone (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:63:68)
+    at Multipart.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\multer\lib\make-middleware.js:187:7)
+    at Multipart.emit (node:events:519:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-11-26 15:22:32 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:126:13)
+2025-11-27 11:17:32 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:126:13)
+2025-11-27 12:40:10 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:86:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-27 12:43:00 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:86:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-27 13:02:29 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:86:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-27 13:02:31 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:86:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-27 13:06:41 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:86:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-27 13:06:43 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:86:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-27 13:58:36 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:86:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-27 14:00:18 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:86:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-27 14:24:13 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:126:13)
+2025-11-27 15:46:06 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:126:13)
+2025-11-27 16:13:53 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:126:13)
+2025-11-27 18:17:05 [ERROR]: ReferenceError: Property is not defined
+    at addFavorite (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\user.controller.ts:535:22)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:78:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-27 18:17:11 [ERROR]: ReferenceError: Property is not defined
+    at addFavorite (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\user.controller.ts:535:22)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:78:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-27 18:17:26 [ERROR]: ReferenceError: Property is not defined
+    at addFavorite (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\user.controller.ts:535:22)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:78:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-11-28 09:50:55 [ERROR]: CustomError: Property ID is required
+    at getUsersFavoriteProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:590:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:295:15
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:600:14)
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:610:14)
+    at processParams (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:664:3)
+2025-11-28 09:51:28 [ERROR]: CustomError: Property ID is required
+    at getUsersFavoriteProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:590:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:295:15
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:600:14)
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:610:14)
+    at processParams (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:664:3)
+2025-11-28 09:51:35 [ERROR]: CustomError: Property ID is required
+    at getUsersFavoriteProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:590:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:295:15
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:600:14)
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:610:14)
+    at processParams (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:664:3)
+2025-11-28 09:53:28 [ERROR]: CustomError: Property ID is required
+    at getUsersFavoriteProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:590:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:295:15
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:600:14)
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:610:14)
+    at processParams (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:664:3)
+2025-11-28 09:53:32 [ERROR]: CustomError: Property ID is required
+    at getUsersFavoriteProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:590:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:295:15
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:600:14)
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:610:14)
+    at processParams (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:664:3)
+2025-11-28 09:53:34 [ERROR]: CustomError: Property ID is required
+    at getUsersFavoriteProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:590:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:295:15
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:600:14)
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:610:14)
+    at processParams (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:664:3)
+2025-11-28 09:53:48 [ERROR]: CustomError: Property ID is required
+    at getUsersFavoriteProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:590:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:295:15
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:600:14)
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:610:14)
+    at processParams (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:664:3)
+2025-11-28 09:53:51 [ERROR]: CustomError: Property ID is required
+    at getUsersFavoriteProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:590:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:295:15
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:600:14)
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:610:14)
+    at processParams (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:664:3)
+2025-11-28 09:54:39 [ERROR]: CustomError: Property ID is required
+    at getUsersFavoriteProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:590:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:295:15
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:600:14)
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:610:14)
+    at processParams (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:664:3)
+2025-11-28 09:54:50 [ERROR]: CustomError: Property ID is required
+    at getUsersFavoriteProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:590:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:295:15
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:600:14)
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:610:14)
+    at processParams (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:664:3)
+2025-11-28 09:57:03 [ERROR]: ReferenceError: propertyId is not defined
+    at getUsersFavoriteProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:593:48)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:295:15
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:600:14)
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:610:14)
+    at processParams (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:664:3)
+2025-11-28 09:57:05 [ERROR]: ReferenceError: propertyId is not defined
+    at getUsersFavoriteProperty (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\property.controller.ts:593:48)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:117:3)
+    at handle (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:295:15
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:600:14)
+    at param (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:610:14)
+    at processParams (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\index.js:664:3)
+2025-11-28 12:41:43 [ERROR]: No reviews found for property ID: 6926a6921431fa02d00f65f4
+2025-11-28 12:43:15 [ERROR]: No reviews found for property ID: 6926a6921431fa02d00f65f4
+2025-11-28 12:49:08 [ERROR]: No reviews found for property ID: 692692b01431fa02d00f630f
+2025-11-28 12:56:31 [ERROR]: No reviews found for property ID: 6925a485899d66db27c9817e
+2025-11-28 13:00:25 [ERROR]: No reviews found for property ID: 692572ac94005166c2247f48
+2025-11-28 14:13:22 [ERROR]: No reviews found for property ID: 6923e7fac7fa6565de389754
+2025-11-28 15:09:32 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:126:13)
+2025-12-05 09:43:32 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:86:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-05 09:44:14 [ERROR]: CustomError: User already exists with this email
+    at registerUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:86:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-05 09:52:46 [ERROR]: MongoServerSelectionError: getaddrinfo EAI_AGAIN cluster0-shard-00-01.ij995.mongodb.net
+    at Topology.selectServer (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\sdam\topology.ts:634:30)
+    at async tryOperation (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\operations\execute_operation.ts:201:16)
+    at async executeOperation (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\operations\execute_operation.ts:115:12)
+    at async FindCursor._initialize (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\cursor\find_cursor.ts:92:22)
+    at async FindCursor.cursorInit (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\cursor\abstract_cursor.ts:949:21)
+    at async FindCursor.fetchBatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\cursor\abstract_cursor.ts:987:7)
+    at async FindCursor.next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\cursor\abstract_cursor.ts:608:9)
+    at async Collection.findOne (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\collection.ts:526:17)
+    at async model.Query._findOne (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:2710:15)
+    at async model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:63)
+2025-12-05 09:53:46 [ERROR]: MongoServerSelectionError: getaddrinfo EAI_AGAIN cluster0-shard-00-01.ij995.mongodb.net
+    at Topology.selectServer (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\sdam\topology.ts:634:30)
+    at async tryOperation (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\operations\execute_operation.ts:201:16)
+    at async executeOperation (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\operations\execute_operation.ts:115:12)
+    at async FindCursor._initialize (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\cursor\find_cursor.ts:92:22)
+    at async FindCursor.cursorInit (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\cursor\abstract_cursor.ts:949:21)
+    at async FindCursor.fetchBatch (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\cursor\abstract_cursor.ts:987:7)
+    at async FindCursor.next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\cursor\abstract_cursor.ts:608:9)
+    at async Collection.findOne (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\collection.ts:526:17)
+    at async model.Query._findOne (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:2710:15)
+    at async model.Query.exec (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongoose\lib\query.js:4627:63)
+2025-12-05 10:44:06 [ERROR]: Error: querySrv ESERVFAIL _mongodb._tcp.cluster0.ij995.mongodb.net
+    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)
+2025-12-05 10:44:10 [ERROR]: Error: querySrv ESERVFAIL _mongodb._tcp.cluster0.ij995.mongodb.net
+    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)
+2025-12-05 10:44:50 [ERROR]: Error: querySrv ESERVFAIL _mongodb._tcp.cluster0.ij995.mongodb.net
+    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)
+2025-12-06 11:02:57 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:04:35 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:04:36 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:04:37 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:04:57 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:05:50 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:06:10 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:06:36 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:07:23 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:07:45 [ERROR]: MongoServerError: db already exists with different case already have: [TypeScript] trying to create [Typescript]
+    at InsertOneOperation.execute (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\operations\insert.ts:88:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async tryOperation (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\operations\execute_operation.ts:283:14)
+    at async executeOperation (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\operations\execute_operation.ts:115:12)
+    at async Collection.insertOne (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\collection.ts:286:12)
+2025-12-06 11:13:44 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:16:35 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:17:15 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:17:20 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:17:43 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:23:21 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:24:51 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:30:24 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:30:56 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:40:39 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:120:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:42:04 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:42:37 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:48:29 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:49:42 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:51:24 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:53:29 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:54:08 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:56:46 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:58:32 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:59:05 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 11:59:28 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:00:44 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:04:34 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:04:45 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:05:34 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:11:11 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:12:06 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:13:04 [ERROR]: Error: data and hash arguments required
+    at Object.compare (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\bcrypt\bcrypt.js:204:17)
+    at E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\bcrypt\promises.js:26:12
+    at new Promise (<anonymous>)
+    at Object.promise (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\bcrypt\promises.js:17:12)
+    at Object.compare (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\bcrypt\bcrypt.js:200:25)
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:126:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:14:44 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:16:12 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:39:05 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:54:18 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:55:11 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:55:40 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-06 12:57:29 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-08 09:39:00 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-08 09:42:35 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-08 09:44:25 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-08 09:46:54 [ERROR]: MongoServerError: db already exists with different case already have: [TypeScript] trying to create [Typescript]
+    at InsertOneOperation.execute (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\operations\insert.ts:88:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async tryOperation (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\operations\execute_operation.ts:283:14)
+    at async executeOperation (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\operations\execute_operation.ts:115:12)
+    at async Collection.insertOne (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\collection.ts:286:12)
+2025-12-08 09:49:20 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:123:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-08 10:59:57 [ERROR]: CustomError: Invalid email or password
+    at loginUser (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\auth.controller.ts:132:13)
+2025-12-08 11:24:04 [ERROR]: No reviews found for property ID: 6923e7fac7fa6565de389754
+2025-12-08 12:11:32 [ERROR]: No reviews found for property ID: 6923e7fac7fa6565de389754
+2025-12-08 12:39:16 [ERROR]: No reviews found for property ID: 6923e7fac7fa6565de389754
+2025-12-08 14:00:39 [ERROR]: No reviews found for property ID: 6923e7fac7fa6565de389754
+2025-12-08 14:00:54 [ERROR]: No reviews found for property ID: 6923e7fac7fa6565de389754
+2025-12-09 11:57:57 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:94:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 12:06:20 [ERROR]: MongoNetworkError: connect ETIMEDOUT 159.41.229.57:27017
+    at TLSSocket.<anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\mongodb\src\cmap\connect.ts:395:16)
+    at Object.onceWrapper (node:events:634:26)
+    at TLSSocket.emit (node:events:519:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+2025-12-09 12:06:57 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:94:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 12:10:38 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:94:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:20:48 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:21:17 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:22:07 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:23:17 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:23:19 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:23:39 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:29:10 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:29:57 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:33:22 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:36:54 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:39:06 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:42:28 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:43:23 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 14:49:57 [ERROR]: CustomError: Validation Error
+    at bookService (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\controllers\service.controller.ts:123:13)
+    at Layer.handleRequest (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\layer.js:152:17)
+    at next (E:\UpLift\TypeScript-Property-Listing-MongoDB\node_modules\router\lib\route.js:157:13)
+    at <anonymous> (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:106:7)
+    at verifyToken (E:\UpLift\TypeScript-Property-Listing-MongoDB\src\middleware\auth.utils.ts:64:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)

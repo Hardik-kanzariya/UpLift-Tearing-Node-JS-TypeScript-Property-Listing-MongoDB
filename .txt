@@ -1,0 +1,856 @@
+Package install 
+
+1. npm install -D tsx
+2. npm install mongoose
+3. npm install -D @types/mongoose
+4. npm install -D typescript tsx ts-node-dev @types/node @types/express @types/cors @types/bcrypt @types/jsonwebtoken @types/morgan @types/multer @types/joi @types/nodemailer
+5. npm install express cors dotenv bcrypt jsonwebtoken joi morgan multer node-cron nodemailer
+6. Package.json "type": "module" ,
+7. npm tsc --init
+8. npm run dev 
+9. npm run build
+10. npm run dev
+
+
+Servicer-provider ==> availablity
+Mon-Sun
+exmaple, mon - 10:00 am to 8:00 pm
+wed - 8:30pm to 10:30, 11:00pm to 12:00 pm
+Book an appointment - for normal user
+
+
+3:00 to 6:00 pm available service_provider che 
+
+and have mare  normal user mate je mare 3:00 to 6:00 PM na solte banavana che and te ne 30 minutes na solte  banavana che 
+
+normal - property list - view
+
+property -> owner -> availability
+
+
+import type { Request, Response } from "express";
+import Service from "../models/service.model.js";
+import Booking from "../models/booking.model.js";
+import type { IUser } from "../types/types.js";
+
+import { responseUtil, errorResponseUtil } from "../utils/respones.js";
+import { CustomError } from "../utils/handler.js";
+import { AUTH_MESSAGES, ENTITY_MESSAGES, STATUS } from "../config/index.js";
+
+/* ============================================================
+    🟦 Helper Functions (Time Conversion, Split, Merge)
+===============================================================*/
+
+// Convert "10:00 AM" → minutes
+function toMinutes(timeStr: string) {
+  const [time, period] = timeStr.split(" ");
+  let [hours, minutes] = time.split(":").map(Number);
+
+  if (period.toLowerCase() === "pm" && hours !== 12) hours += 12;
+  if (period.toLowerCase() === "am" && hours === 12) hours = 0;
+
+  return hours * 60 + minutes;
+}
+
+// Back to "10:00 AM"
+function formatTime(totalMin: number) {
+  let hours = Math.floor(totalMin / 60);
+  let minutes = totalMin % 60;
+  const period = hours >= 12 ? "PM" : "AM";
+
+  if (hours > 12) hours -= 12;
+  if (hours === 0) hours = 12;
+
+  return `${hours}:${minutes.toString().padStart(2, "0")} ${period}`;
+}
+
+// Check if a 30-min slot belongs in provider range
+function isSlotInsideRange(
+  start: string,
+  end: string,
+  rangeStart: string,
+  rangeEnd: string
+) {
+  return (
+    toMinutes(start) >= toMinutes(rangeStart) &&
+    toMinutes(end) <= toMinutes(rangeEnd)
+  );
+}
+
+// Split a provider slot into multiple 30-minute slots
+function splitInto30MinSlots(start: string, end: string) {
+  const slots: string[] = [];
+  let startMin = toMinutes(start);
+  const endMin = toMinutes(end);
+
+  while (startMin + 30 <= endMin) {
+    const slotStart = formatTime(startMin);
+    const slotEnd = formatTime(startMin + 30);
+
+    slots.push(`${slotStart} - ${slotEnd}`);
+    startMin += 30;
+  }
+
+  return slots;
+}
+
+// Merge 30-min slots into large time ranges again
+function mergeTimeRanges(slots: string[]) {
+  if (slots.length === 0) return [];
+
+  const ranges: any[] = [];
+  let [start, end] = slots[0].split(" - ");
+
+  for (let i = 1; i < slots.length; i++) {
+    const [currStart, currEnd] = slots[i].split(" - ");
+
+    if (currStart === end) {
+      end = currEnd;
+    } else {
+      ranges.push({ start, end });
+      [start, end] = [currStart, currEnd];
+    }
+  }
+
+  ranges.push({ start, end });
+  return ranges;
+}
+
+// Remove specific 30-min slot
+function remove30MinSlot(providerSlots: any[], start: string, end: string) {
+  const allMiniSlots = providerSlots.flatMap(slot =>
+    splitInto30MinSlots(slot.start, slot.end)
+  );
+
+  // Remove booked slot
+  const remaining = allMiniSlots.filter(s => s !== `${start} - ${end}`);
+
+  // Merge back
+  return mergeTimeRanges(remaining);
+}
+
+/* ============================================================
+    🟩 Create Service
+===============================================================*/
+export const createService = async (req: Request, res: Response) => {
+  try {
+    const user = req.user as IUser;
+
+    if (!user) {
+      throw new CustomError(AUTH_MESSAGES.UNAUTHORIZED, STATUS.UNAUTHORIZED);
+    }
+
+    const value = req.body;
+
+    const newService = await Service.create({
+      serviceProviderId: user._id,
+      name: value.name,
+      description: value.description,
+      price: value.price,
+      availability: value.availability,
+    });
+
+    return responseUtil(res, STATUS.SUCCESS, ENTITY_MESSAGES.SERVICE_CREATED, newService);
+  } catch (error) {
+    return errorResponseUtil(res, error);
+  }
+};
+
+/* ============================================================
+    🟨 Get Availability
+===============================================================*/
+export const getAvailability = async (req: Request, res: Response) => {
+  try {
+    const user = req.user as IUser;
+    const { serviceId } = req.params;
+
+    const service = await Service.findOne({
+      _id: serviceId,
+      serviceProviderId: user._id,
+    });
+
+    if (!service) {
+      throw new CustomError("Service not found or unauthorized", STATUS.NOT_FOUND);
+    }
+
+    return responseUtil(res, STATUS.SUCCESS, ENTITY_MESSAGES.AVAILABILITY_FETCHED, service.availability);
+
+  } catch (error) {
+    return errorResponseUtil(res, error);
+  }
+};
+
+/* ============================================================
+    🟦 Update Availability
+===============================================================*/
+export const updateAvailability = async (req: Request, res: Response) => {
+  try {
+    const user = req.user as IUser;
+    const { serviceId, availability } = req.body;
+
+    const service = await Service.findOne({
+      _id: serviceId,
+      serviceProviderId: user._id
+    });
+
+    if (!service) {
+      throw new CustomError("Service not found or unauthorized", STATUS.NOT_FOUND);
+    }
+
+    service.availability = availability;
+    await service.save();
+
+    return responseUtil(res, STATUS.SUCCESS, ENTITY_MESSAGES.AVAILABILITY_UPDATED, service);
+
+  } catch (error) {
+    return errorResponseUtil(res, error);
+  }
+};
+
+/* ============================================================
+    🟥 Book Service (with 30-minute slots)
+===============================================================*/
+export const bookService = async (req: Request, res: Response) => {
+  try {
+    const user = req.user as IUser;
+
+    const { serviceId, day, slot, message } = req.body;
+
+    if (!slot || !slot.includes("-")) {
+      throw new CustomError("Invalid slot format", STATUS.BAD_REQUEST);
+    }
+
+    const [start, end] = slot.split(" - ");
+
+    const service = await Service.findById(serviceId);
+    if (!service) {
+      throw new CustomError(ENTITY_MESSAGES.SERVICE_NOT_FOUND, STATUS.NOT_FOUND);
+    }
+
+    const dayEntry = service.availability.find(a => a.day === day);
+    if (!dayEntry) {
+      throw new CustomError("Service not available this day", STATUS.BAD_REQUEST);
+    }
+
+    const validSlot = dayEntry.slots.some(s =>
+      isSlotInsideRange(start, end, s.start, s.end)
+    );
+
+    if (!validSlot) {
+      throw new CustomError("Time slot not available", STATUS.BAD_REQUEST);
+    }
+
+    // Remove one 30-minute slot
+    dayEntry.slots = remove30MinSlot(dayEntry.slots, start, end);
+
+    await service.save();
+
+    // Save booking
+    const booking = await Booking.create({
+      buyerId: user._id,
+      serviceId,
+      date: new Date(),
+      time: slot,
+      message
+    });
+
+    return responseUtil(res, STATUS.SUCCESS, ENTITY_MESSAGES.SERVICE_BOOKED, booking);
+
+  } catch (error) {
+    return errorResponseUtil(res, error);
+  }
+};
+
+/* ============================================================
+    🟩 Popular Services
+===============================================================*/
+export const getPopularServices = async (req: Request, res: Response) => {
+  try {
+    const popular = await Booking.aggregate([
+      { $group: { _id: "$serviceId", totalBookings: { $sum: 1 } } },
+      { $sort: { totalBookings: -1 } },
+      { $limit: 5 },
+      {
+        $lookup: {
+          from: "services",
+          localField: "_id",
+          foreignField: "_id",
+          as: "service",
+        },
+      },
+      { $unwind: "$service" },
+    ]);
+
+    return responseUtil(res, STATUS.SUCCESS, ENTITY_MESSAGES.ALL_SERVICES_FETCHED, popular);
+  } catch (error) {
+    return errorResponseUtil(res, error);
+  }
+};
+
+
+
+
+
+
+
+// import type { Request, Response } from "express";
+// import Service from "../models/service.model.js";
+// import Booking from "../models/booking.model.js";
+// import mongoose from "mongoose";
+// import type { IService, IBooking, IUser } from "../types/types.js";
+// import { responseUtil, errorResponseUtil } from "../utils/respones.js";
+// import { CustomError } from "../utils/handler.js";
+// import { AUTH_MESSAGES, ENTITY_MESSAGES, STATUS } from "../config/index.js";
+// import { availabilitySchema, bookServiceSchema, serviceSchema, validate } from "../validation/schemas.js";
+// import logger from "../utils/logger.js";
+// import { clear } from "console";
+// import Property from "../models/property.model.js";
+
+/* -------------------- Get All Services -------------------- */
+// export const getAllServices = async (req: Request, res: Response) => {
+//   try {
+//     const services = await Service.find().populate("serviceProviderId", "username email");
+
+//     if (!services || services.length === 0) {
+//       logger.info("No services found in the database.");
+//       throw new CustomError(ENTITY_MESSAGES.SERVICE_NOT_FOUND, STATUS.NOT_FOUND);
+//     }
+
+//     logger.info("Fetched all services successfully.");
+//     return responseUtil(res, STATUS.SUCCESS, ENTITY_MESSAGES.ALL_SERVICES_FETCHED, services);
+//   } catch (error) {
+//     logger.error("Error occurred while fetching all services:", error);
+//     return errorResponseUtil(res, error);
+//   }
+// };
+
+/* -------------------- Create Service -------------------- */
+
+// export const createService = async (req: Request, res: Response) => {
+//   try {
+//     const user = req.user as IUser;
+
+//     if (!user) {
+//       throw new CustomError(AUTH_MESSAGES.UNAUTHORIZED, STATUS.UNAUTHORIZED);
+//     }
+
+//     const { error, value } = serviceSchema.validate(req.body);
+//     if (error) {
+//       throw new CustomError(ENTITY_MESSAGES.VALIDATION_ERROR, STATUS.BAD_REQUEST, error);
+//     }
+
+//     const newService = await Service.create({
+//       serviceProviderId: user._id,
+//       name: value.name,
+//       description: value.description,
+//       price: value.price,
+//       availability: value.availability,  //  correct
+//     });
+
+//     return responseUtil(res, STATUS.SUCCESS, ENTITY_MESSAGES.SERVICE_CREATED, newService);
+
+//   } catch (error) {
+//     return errorResponseUtil(res, error);
+//   }
+// };
+
+
+
+
+// -------------------- BOOK SERVICE CONTROLLER -------------------- //
+
+// export const bookService = async (req: Request, res: Response) => {
+//   try {
+//     const user = req.user as IUser;
+//     const { serviceId, day, slot, message } = req.body;
+
+//     if (!slot || !slot.includes(" - ")) {
+//       throw new CustomError("Invalid slot format", STATUS.BAD_REQUEST);
+//     }
+
+//     const [start, end] = slot.split(" - ");
+
+//     const service = await Service.findById(serviceId);
+//     console.log("SERVICE FOUND: ", service);
+//     if (!service) {
+//       throw new CustomError(ENTITY_MESSAGES.SERVICE_NOT_FOUND, STATUS.NOT_FOUND);
+//     }
+
+//     const dayEntry = service.availability.find((a) => a.day === day);
+//     console.log("DAY ENTRY: ", dayEntry);
+//     if (!dayEntry) {
+//       throw new CustomError("Service not available this day", STATUS.BAD_REQUEST);
+//     }
+
+//     // Check if provider has this time available
+//     const providerHasSlot = dayEntry.slots.some((s) =>
+//       isSlotInsideRange(start, end, s.start, s.end)
+//     );
+
+//     if (!providerHasSlot) {
+//       throw new CustomError("Time slot not available", STATUS.BAD_REQUEST);
+//     }
+
+//     dayEntry.slots = remove30MinSlot(dayEntry.slots, start, end);
+
+//     await service.save();
+
+//     const booking = await Booking.create({
+//       buyerId: user._id,
+//       serviceId,
+//       date: new Date(),
+//       time: slot,
+//       message,
+//     });
+
+//     return responseUtil(res, STATUS.SUCCESS, ENTITY_MESSAGES.SERVICE_BOOKED, booking);
+//   } catch (error) {
+//     return errorResponseUtil(res, error);
+//   }
+// };
+
+// --------------------- BOOK Appointment CONTROLLER --------------------- //
+
+// export const bookAppointment = async (req, res) => {
+//   try {
+//     const user = req.user;
+//     const { propertyId, serviceId, day, slot } = req.body;
+
+//     if (!propertyId || !serviceId || !day || !slot) {
+//       throw new CustomError(
+//         "propertyId, serviceId, day, slot are required",
+//         STATUS.BAD_REQUEST
+//       );
+//     }
+
+//     // 1️⃣ Validate property exists
+//     const property = await Property.findById(propertyId);
+//     if (!property) throw new CustomError("Property not found", 404);
+
+//     // 2️⃣ Validate service exists
+//     const service = await Service.findById(serviceId);
+//     if (!service) throw new CustomError("Service not found", 404);
+
+//     // 3️⃣ Check if given day exists
+//     const dayObj = service.availability.find((d) => d.day === day);
+//     if (!dayObj) throw new CustomError("Day not available", 400);
+
+//     // 4️⃣ Check if slot exists in generated slots
+//     let generatedSlots = [];
+//     dayObj.slots.forEach((s) => {
+//       generatedSlots.push(...generate30MinSlots(s.start, s.end));
+//     });
+
+//     if (!generatedSlots.includes(slot)) {
+//       throw new CustomError("Slot is not available", 400);
+//     }
+
+//     // 5️⃣ Save booking
+//     const booking = await Booking.create({
+//       userId: user._id,
+//       propertyId,
+//       serviceId,
+//       day,
+//       slot,
+//     });
+
+//     // 6️⃣ Remove booked slot from availability
+//     generatedSlots = generatedSlots.filter((x) => x !== slot);
+
+//     dayObj.slots = convertBackToRanges(generatedSlots);
+//     await service.save();
+
+//     return responseUtil(res, 200, "Appointment booked successfully", booking);
+
+//   } catch (error) {
+//     return errorResponseUtil(res, error);
+//   }
+// };
+
+// function convertBackToRanges(slots) {
+//   if (slots.length === 0) return [];
+
+//   const ranges = [];
+//   let start = slots[0].split(" - ")[0];
+//   let prevEnd = slots[0].split(" - ")[1];
+
+//   const toMin = (t) => {
+//     let [time, period] = t.split(" ");
+//     let [h, m] = time.split(":").map(Number);
+//     if (period === "PM" && h !== 12) h += 12;
+//     if (period === "AM" && h === 12) h = 0;
+//     return h * 60 + m;
+//   };
+
+//   for (let i = 1; i < slots.length; i++) {
+//     const [st, en] = slots[i].split(" - ");
+
+//     if (toMin(st) === toMin(prevEnd)) {
+//       prevEnd = en;
+//     } else {
+//       ranges.push({ start, end: prevEnd });
+//       start = st;
+//       prevEnd = en;
+//     }
+//   }
+
+//   ranges.push({ start, end: prevEnd });
+//   return ranges;
+// }
+/* -------------------- Update Availability -------------------- */
+// export const updateAvailability = async (req: Request, res: Response) => {
+//   try {
+//     const user = req.user as IUser;
+
+//     let { serviceId, availability } = req.body;
+
+//     const { error } = availabilitySchema.validate({ availability });
+//     if (error) {
+//       throw new CustomError("Invalid availability format", STATUS.BAD_REQUEST, error);
+//     }
+
+//     const service = await Service.findOne({
+//       _id: serviceId,
+//       serviceProviderId: user._id,
+//     });
+
+//     if (!service) {
+//       throw new CustomError("Service not found or unauthorized", STATUS.NOT_FOUND);
+//     }
+
+//     service.availability = availability;
+//     await service.save();
+
+//     return responseUtil(
+//       res,
+//       STATUS.SUCCESS,
+//       ENTITY_MESSAGES.AVAILABILITY_UPDATED,
+//       service.availability
+//     );
+
+//   } catch (error) {
+//     return errorResponseUtil(res, error);
+//   }
+// };
+
+// -------------------- Get Availability -------------------- //
+
+// function generate30MinSlots(start: string, end: string): string[] {
+//   const slots: string[] = [];
+
+//   const toMinutes = (time: string) => {
+//     const [t, modifier] = time.split(" ");
+//     let [hours, minutes] = t.split(":").map(Number);
+
+//     if (modifier === "PM" && hours !== 12) hours += 12;
+//     if (modifier === "AM" && hours === 12) hours = 0;
+
+//     return hours * 60 + minutes;
+//   };
+
+//   const toTimeString = (mins: number) => {
+//     let h = Math.floor(mins / 60);
+//     const m = mins % 60;
+//     const ampm = h >= 12 ? "PM" : "AM";
+//     if (h === 0) h = 12;
+//     else if (h > 12) h -= 12;
+//     return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")} ${ampm}`;
+//   };
+
+//   let startMin = toMinutes(start);
+//   const endMin = toMinutes(end);
+
+//   while (startMin + 30 <= endMin) {
+//     const slotStart = toTimeString(startMin);
+//     const slotEnd = toTimeString(startMin + 30);
+
+//     slots.push(`${slotStart} - ${slotEnd}`);
+//     startMin += 30;
+//   }
+
+//   return slots;
+// }
+
+// export const getAvailability = async (req: Request, res: Response) => {
+//   try {
+//     const { serviceId } = req.params;
+
+//     const service = await Service.findById(serviceId).select("availability name");
+//     console.log("Service fetched: ", service);
+
+//     if (!service) {
+//       throw new CustomError("Service not found", STATUS.NOT_FOUND);
+//     }
+
+//     const slotResponse = service.availability.map((dayObj: any) => {
+//       const generatedSlots: string[] = [];
+
+//       console.log("DAY OBJ => ", dayObj);
+
+//       dayObj.slots.forEach((s: any) => {
+//         generatedSlots.push(...generate30MinSlots(s.start, s.end));
+//       });
+
+//       console.log("GENERATED SLOTS => ", generatedSlots);
+
+//       return {
+//         day: dayObj.day,
+//         slots: generatedSlots
+//       };
+//     });
+
+//     return responseUtil(
+//       res,
+//       STATUS.SUCCESS,
+//       "Service availability fetched",
+//       slotResponse
+//     );
+
+//   } catch (error) {
+//     return errorResponseUtil(res, error);
+//   }
+// };
+
+
+// export const getAvailability = async (req: Request, res: Response) => {
+//   try {
+//     const { propertyId } = req.params;
+
+//     // 1) Find property
+//     const property = await Property.findById(propertyId);
+//     if (!property) {
+//       throw new CustomError("Property not found", 404);
+//     }
+
+//     // 2) Must have service assigned
+//     if (!property.serviceId) {
+//       throw new CustomError("This property has no service assigned", 400);
+//     }
+
+//     // 3) Fetch service availability
+//     const service = await Service.findById(property.serviceId).select("availability name");
+//     if (!service) {
+//       throw new CustomError("Service not found", 404);
+//     }
+
+//     // 4) Convert each time range to 30-minute slots
+//     const slotResponse = service.availability.map((dayObj: any) => {
+//       const slots: string[] = [];
+
+//       dayObj.slots.forEach((s: any) => {
+//         slots.push(...generate30MinSlots(s.start, s.end));
+//       });
+
+//       return {
+//         day: dayObj.day,
+//         slots
+//       };
+//     });
+
+//     return responseUtil(res, 200, "Availability fetched successfully", slotResponse);
+
+//   } catch (error) {
+//     return errorResponseUtil(res, error);
+//   }
+// };
+
+// /* -------------------- Get Popular Services -------------------- */
+
+// export const getPopularServices = async (req: Request, res: Response) => {
+//   try {
+//     const popularServices = await Booking.aggregate([
+//       { $group: { _id: "$serviceId", totalBookings: { $sum: 1 } } },
+//       { $sort: { totalBookings: -1 } }, { $limit: 3 },
+//       {
+//         $lookup: {
+//           from: "services", // collection name in MongoDB
+//           localField: "_id", // serviceId from Booking group
+//           foreignField: "_id", // _id in services collection
+//           as: "service"
+//         }
+//       }, { $unwind: "$service" },
+//       {
+//         $project: {
+//           _id: "$service._id",
+//           name: "$service.name",
+//           description: "$service.description",
+//           price: "$service.price",
+//           totalBookings: 1
+//         }
+//       }
+//     ]);
+
+//     logger.info("Fetched popular services successfully.");
+//     return responseUtil(res, STATUS.SUCCESS, ENTITY_MESSAGES.ALL_SERVICES_FETCHED, popularServices);
+//   } catch (error) {
+//     logger.error("Error occurred while fetching popular services:", error);
+//     return errorResponseUtil(res, error);
+//   }
+// };
+
+
+// export const getAvailabilityForProperty = async (
+//   req: Request,
+//   res: Response
+// ) => {
+//   try {
+//     const { propertyId } = req.params;
+
+//     const property = await Property.findById(propertyId);
+//     if (!property) {
+//       throw new CustomError("Property not found", 404);
+//     }
+
+//     const owner = (await User.findById(property.ownerId)) as {
+//       availability: DayAvailability[];
+//     };
+
+//     if (!owner) {
+//       throw new CustomError("Owner not found", 404);
+//     }
+
+//     if (!owner.availability || owner.availability.length === 0) {
+//       throw new CustomError("Owner has not set availability", 400);
+//     }
+
+//     // Previous bookings
+//     const bookings = await Appointment.find({ propertyId });
+
+//     const response = owner.availability.map((dayObj: DayAvailability) => {
+//       let allSlots: string[] = [];
+
+//       // Generate 30-min slots
+//       dayObj.slots.forEach((slot: SlotRange) => {
+//         allSlots.push(...generate30MinSlots(slot.start, slot.end));
+//       });
+
+//       // Booked slots from DB
+//       const bookedSlots = bookings
+//         .filter((b) => b.day === dayObj.day)
+//         .map((b) => b.slot);
+
+//       return {
+//         day: dayObj.day,
+//         slots: allSlots.filter((slot) => !bookedSlots.includes(slot)),
+//       };
+//     });
+
+//     return responseUtil(res, 200, "Availability loaded", response);
+//   } catch (error) {
+//     return errorResponseUtil(res, error);
+//   }
+// };
+
+// export const getAvailabilityForProperty = async (req: Request, res: Response) => {
+//   try {
+//     const { propertyId } = req.params;
+
+//     const property = await Property.findById(propertyId);
+//     if (!property) throw new CustomError("Property not found", 404);
+
+//     const owner = await User.findById(property.ownerId);
+//     if (!owner) throw new CustomError("Owner not found", 404);
+
+//     if (!owner.availability || owner.availability.length === 0) {
+//       throw new CustomError("Owner has not set availability", 400);
+//     }
+
+//     // fetch booked slot ranges (ex: "03:00 PM - 03:30 PM")
+//     const bookings = await Appointment.find({ propertyId });
+
+//     const response = owner.availability.map((dayObj: any) => {
+//       let singleSlots: string[] = [];
+
+//       // 1 Generate 30-min timestamps
+//       dayObj.slots.forEach((slot: any) => {
+//         singleSlots.push(...generate30MinSlots(slot.start, slot.end));
+//       });
+
+//       // 2 Convert timestamps into RANGE FORMAT
+//       const rangeSlots: string[] = [];
+//       for (let i = 0; i < singleSlots.length - 1; i++) {
+//         const start = singleSlots[i];
+//         const end = singleSlots[i + 1];
+//         rangeSlots.push(`${start} - ${end}`);
+//       }
+
+//       // 3 Extract booked ranges
+//       const bookedRanges = bookings
+//         .filter((b) => b.day === dayObj.day)
+//         .map((b) => b.slot); //["03:00 PM - 03:30 PM"]
+
+//       // 4 Remove booked ranges
+//       const availableRanges = rangeSlots.filter(
+//         (range) => !bookedRanges.includes(range)
+//       );
+
+//       return {
+//         day: dayObj.day,
+//         slots: availableRanges
+//       };
+//     });
+
+//     return responseUtil(res, 200, "Availability loaded", response);
+
+//   } catch (error) {
+//     return errorResponseUtil(res, error);
+//   }
+// };
+
+// export const bookAppointment = async (req: Request, res: Response) => {
+//   try {
+//     const user = req.user as IUser;
+//     console.log("User =====> ", user);
+
+//     const { error, value } = bookAppointmentSchema.validate(req.body);
+//     if (error) {
+//       logger.warn("Service booking validation failed:", error);
+//       throw new CustomError(
+//         ENTITY_MESSAGES.VALIDATION_ERROR,
+//         STATUS.BAD_REQUEST,
+//         error
+//       );
+//     }
+
+//     const { propertyId, day, slot } = value;
+//     console.log("Booking details:", value);
+
+//     if (!propertyId || !day || !slot) {
+//       throw new CustomError("Missing booking details", 400);
+//     }
+
+//     const property = await Property.findById(value.propertyId);
+//     if (!property) {
+//       throw new CustomError("Property not found", 404);
+//     }
+
+//     // check if slot already booked
+//     const already = await Appointment.findOne({
+//       propertyId: value.propertyId,
+//       day: value.day,
+//       slot: value.slot,
+//     });
+
+//     if (already) {
+//       throw new CustomError("Slot already booked", 400);
+//     }
+
+//     const appointment = await Appointment.create({
+//       userId: user._id,
+//       propertyId: value.propertyId,
+//       day: value.day,
+//       slot: value.slot,
+//     });
+//     return responseUtil(
+//       res,
+//       200,
+//       "Appointment booked successfully",
+//       appointment
+//     );
+//   } catch (error) {
+//     return errorResponseUtil(res, error);
+//   }
+// };
+
+// -------------------- Get Availability For Property -------------------- //
+

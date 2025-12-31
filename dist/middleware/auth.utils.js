@@ -1,0 +1,78 @@
+import jwt from "jsonwebtoken";
+import User from "../models/user.model.js";
+import { MESSAGES, STATUS } from "../config/index.js";
+import { responseUtil } from "../utils/respones.js";
+// 1 Create JWT token
+export const createToken = (userId) => {
+    if (!process.env.JWT_SECRET)
+        throw new Error("JWT_SECRET not defined");
+    return jwt.sign({ id: userId }, process.env.JWT_SECRET);
+};
+// 2 Send token in HttpOnly cookie
+export const sendToken = (userId, res) => {
+    const token = createToken(userId);
+    res.cookie("token", token, {
+        httpOnly: true,
+        secure: process.env.NODE_ENV === "production",
+        sameSite: "strict",
+        maxAge: 25 * 24 * 60 * 60 * 1000, // 25 days
+    });
+    return token;
+};
+// 3 Verify JWT token
+export const verifyToken = async (reqOrToken, res, next) => {
+    try {
+        let token;
+        console.log("running");
+        if (typeof reqOrToken !== "string") {
+            // Middleware usage
+            const req = reqOrToken;
+            token = req.headers["authorization"]?.startsWith("Bearer ")
+                ? req.headers["authorization"].split(" ")[1]
+                : req.cookies?.token || "";
+            // console.log("token",token);
+            if (!token) {
+                res.status(403).json({ message: "No token provided" });
+                return;
+            }
+            const payload = jwt.verify(token, process.env.JWT_SECRET);
+            const user = await User.findById(payload.id);
+            if (!user) {
+                res.status(404).json({ message: "User not found" });
+                return;
+            }
+            req.user = user;
+            next();
+            return;
+        }
+        // Utility usage
+        token = reqOrToken;
+        const payload = jwt.verify(token, process.env.JWT_SECRET);
+        const user = await User.findById(payload.id);
+        if (!user)
+            throw new Error("User not found");
+        return user;
+    }
+    catch {
+        if (res) {
+            res.status(401).json({ message: "Invalid or expired token" });
+            return;
+        }
+        throw new Error("Invalid or expired token");
+    }
+};
+// 4 Role-based authorization middleware
+export const authorizeRoles = (...roles) => {
+    return (req, res, next) => {
+        verifyToken(req, res, () => {
+            if (!req.user) {
+                return responseUtil(res, STATUS.UNAUTHORIZED, MESSAGES.UNAUTHORIZED, null);
+            }
+            if (!roles.includes(req.user.role)) {
+                return responseUtil(res, STATUS.UNAUTHORIZED, MESSAGES.UNAUTHORIZED, null);
+            }
+            next();
+        });
+    };
+};
+//# sourceMappingURL=auth.utils.js.map
